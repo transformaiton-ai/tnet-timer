@@ -1,0 +1,19 @@
+{
+  "id": "tnet-timer",
+  "name": "TNet Timer",
+  "version": "1.0.0",
+  "description": "A focus timer with ALO, a robot coach that stays on top of your windows",
+  "repo": "transformaiton-ai/tnet-timer",
+  "help": "https://www.transformaiton.net/tools/tnet-timer",
+  "app": "app",
+  "electron": "45.6.0",
+  "iconWin": "build/icon.ico",
+  "iconPng": "build/icon.png",
+  "afterInstall": [
+    "TNet Timer is open in the top-right corner of the screen. ALO, the robot, is their focus coach.",
+    "Press + to add a task, then click it to start a 30-minute countdown. Extend adds 30 minutes and Done sets off fireworks.",
+    "The pin button keeps it on top of other windows, and the arrows button switches to a small mini timer.",
+    "The sliders button opens the settings: time per task, sounds, voice countdown, and opening it when they sign in.",
+    "Help: https://www.transformaiton.net/tools/tnet-timer"
+  ]
+}
