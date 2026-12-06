@@ -60,9 +60,17 @@ Shortcuts:
 
 Double-click a task to rename it.
 
+## Updates
+
+Click **UPDATE** beside Help in the full desktop window. The button turns yellow when a newer version is available. Choose **Update and restart** or **Later**. Finish any active work before restarting.
+
+The installed app checks its public GitHub version on startup and once a day while open. No task content, usage history, scan results or account credentials are sent to GitHub. It downloads app files from one commit and checks their Git blob hashes before replacing the installed copy. Local user data stays in place. The previous app files remain under `~/.transformaiton/updates` for recovery.
+
+Already using an older version without the button? Run the setup command above once. Repeat setup if the shared Electron runtime changes. Browser previews and source checkouts cannot replace local desktop files.
+
 ## Privacy
 
-- Everything stays on your computer. The app makes no network requests at all.
+- Everything stays on your computer. The desktop app checks GitHub for updates.
 - No analytics, no tracking, no accounts.
 - The only links to us are the Help and "by Transformaiton" links at the bottom of the window. They open our website in your browser, and only when you click them.
 - Open source (MIT).

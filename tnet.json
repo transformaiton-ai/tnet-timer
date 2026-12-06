@@ -1,7 +1,7 @@
 {
   "id": "tnet-timer",
   "name": "TNet Timer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A focus timer with ALO, a robot coach that stays on top of your windows",
   "repo": "transformaiton-ai/tnet-timer",
   "help": "https://www.transformaiton.net/tools/tnet-timer",

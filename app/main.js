@@ -178,3 +178,5 @@ if (!tnet.uninstalling) {
 }
 
 app.on('window-all-closed', () => app.quit());
+
+require('./updater.cjs').install(() => win, () => false)

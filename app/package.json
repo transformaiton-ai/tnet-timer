@@ -1,7 +1,7 @@
 {
   "name": "tnet-timer",
   "productName": "TNet Timer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A focus timer with ALO, an always-on-top coach: pick a task, focus for 30 minutes, extend or finish. A free tool from Transformaiton.net.",
   "main": "main.js",
   "private": true,
